@@ -6,6 +6,16 @@ Detailed changelog of [Astronomical Clock](https://AstronomicalClock.eu/). You'l
 
 ---
 
+## [1.1.8.150] - 2026-12-12
+
+### Changed
+- Data page builds faster and only once when opened
+
+### Fixed
+- Weather now rebuilds cleanly after location or time zone changes
+ Status log on page 4 now also works on direct start
+- Openmet ICON-D2 missing unused weather data now don't hinder weather display
+
 ## [1.1.8.146] - 2026-11-23
 
 ### Changed
