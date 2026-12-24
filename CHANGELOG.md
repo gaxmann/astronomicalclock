@@ -6,6 +6,11 @@ Detailed changelog of [Astronomical Clock](https://AstronomicalClock.eu/). You'l
 
 ---
 
+## [1.1.8.153] - 2026-12-24
+
+### Fixed
+- Weather analysis and singularities were not rounded to whole degrees prior to the analysis
+
 ## [1.1.8.150] - 2026-12-12
 
 ### Changed
