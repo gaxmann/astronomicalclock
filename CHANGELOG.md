@@ -6,7 +6,10 @@ Detailed changelog of [Astronomical Clock](https://AstronomicalClock.eu/). You'l
 
 ---
 
-## [1.1.8.153] - 2026-12-24
+## [1.1.8.158] - 2026-12-24
+
+### Added
+- Weather trend analysis now also displayed on dial with icon
 
 ### Fixed
 - Weather analysis and singularities were not rounded to whole degrees prior to the analysis
