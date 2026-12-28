@@ -6,6 +6,19 @@ Detailed changelog of [Astronomical Clock](https://AstronomicalClock.eu/). You'l
 
 ---
 
+## [1.1.8.161] - 2026-12-28
+
+### Changed
+- Opening or closing a current or upcoming weather singularity also opens or closes the 9-day weather chart
+- Reduced unnecessary 48h weather chart updates
+
+### Fixed
+- Excessive weather requests when cached data is missing
+- Offline operation after incomplete app updates
+- Agnihotra times after small changes in location
+- Map selection beyond the international date line
+- Weather time handling during daylight saving time transitions
+
 ## [1.1.8.159] - 2026-12-24
 
 ### Added
