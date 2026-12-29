@@ -6,6 +6,11 @@ Detailed changelog of [Astronomical Clock](https://AstronomicalClock.eu/). You'l
 
 ---
 
+## [1.1.8.163] - 2026-12-29
+
+### Added
+- Direct link to start GSC with coordinates from another application
+
 ## [1.1.8.161] - 2026-12-28
 
 ### Changed
