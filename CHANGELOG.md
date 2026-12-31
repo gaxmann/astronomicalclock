@@ -12,7 +12,7 @@ Detailed changelog of [Astronomical Clock](https://AstronomicalClock.eu/). You'l
 - Direct link to start GSC with coordinates from another application #1.1.8.163
 
 ## Fixed
-- Agnihotra calculations didn't have a suitable cache key
+- Agnihotra calculations didn't have a suitable cache key #1.1.8.164
 
 ## [1.1.8.161] - 2026-12-28
 
