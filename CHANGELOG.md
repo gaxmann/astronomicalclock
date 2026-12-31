@@ -13,6 +13,7 @@ Detailed changelog of [Astronomical Clock](https://AstronomicalClock.eu/). You'l
 
 ## Fixed
 - Agnihotra calculations didn't have a suitable cache key #1.1.8.164
+- Other loc jitter optimisations #1.1.8.164 
 
 ## [1.1.8.161] - 2026-12-28
 
